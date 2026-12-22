@@ -21,208 +21,293 @@
   </header>
 
   <main class="project-main project-layout-v2">
-    <h1 class="page-main-title">My Portofolio</h1>
-
-    <section class="github-section project-banner">
-      <h2>UAS Web &amp; Repositori</h2>
-      <p>Akses langsung aplikasi pemulihan citra yang sudah dideploy serta kode sumbernya di GitHub.</p>
-      <div class="github-buttons">
-        <a href="https://archiveofjahra.github.io/Pengolahan-Citra-Digital-Semester-3/UAS-PemulihanCitra.html" target="_blank" class="button">
-          Buka Web UAS
-        </a>
-        <a href="https://github.com/archiveofjahra/Pengolahan-Citra-Digital-Semester-3" target="_blank" class="button button-outline">
-          Lihat Kode di GitHub
-        </a>
-      </div>
-    </section>
-
-    <section class="figma-section">
-      <div class="section-head-row">
-        <div>
-          <span class="badge-tag">UI/UX Prototype • Figma</span>
-          <h2>Project UAP HCI</h2>
-        </div>
-        <div class="github-buttons">
-          <a href="https://www.figma.com/design/Gl4AQLGx9dLLDMryipntzz/project-UAP-HCI?node-id=143-315&t=tojNY4VT4nztVij8-1" target="_blank" rel="noopener noreferrer" class="button">
-            Buka di Figma
-          </a>
-        </div>
-      </div>
-
-      <p class="section-note">
-        Pratinjau desain &amp; alur antarmuka langsung di halaman portofolio.
+    <div class="binder-top-meta">
+      <span class="pill-badge">Meja Arsip Interaktif</span>
+      <h1 class="page-main-title">My Portofolio</h1>
+      <p class="binder-subtitle">
+        Pilih tab folder di bawah untuk berpindah antar bagian portofolio secara rapi tanpa mengubah struktur penilaian.
       </p>
+    </div>
 
-      <div class="doc-box figma-box">
-        <h4>Prototype UAP HCI</h4>
-        <iframe
-          src="https://embed.figma.com/design/Gl4AQLGx9dLLDMryipntzz/project-UAP-HCI?node-id=143-315&embed-host=share"
-          class="figma-frame"
-          allowfullscreen>
-        </iframe>
-      </div>
-    </section>
+    <!-- TAB FOLDER ALA SCRAPBOOK FORMAL -->
+    <div class="folder-tabs" role="tablist" aria-label="Kategori Portofolio">
+      <button type="button" class="folder-tab is-active" data-tab="ringkasan" role="tab" aria-selected="true">
+        <span class="tab-num">01</span> UAS &amp; Figma
+      </button>
+      <button type="button" class="folder-tab" data-tab="himakom" role="tab" aria-selected="false">
+        <span class="tab-num">02</span> Himakom, Canva &amp; Sertifikat
+      </button>
+      <button type="button" class="folder-tab" data-tab="arsip" role="tab" aria-selected="false">
+        <span class="tab-num">03</span> Arsip Karya &amp; Video
+      </button>
+    </div>
 
-    <section class="canva-section">
-      <div class="section-head-row">
-        <div>
-          <span class="badge-tag badge-org">Desain &amp; Dokumentasi • Canva</span>
-          <h2>Arsip Design Selama Menjadi PDD di Eksternal Himakom</h2>
-        </div>
+    <!-- PANEL 01: UAS & FIGMA -->
+    <div class="binder-sheet" data-panel="ringkasan">
+      <section class="github-section project-banner">
+        <h2>UAS Web &amp; Repositori</h2>
+        <p>Akses langsung aplikasi pemulihan citra yang sudah dideploy serta kode sumbernya di GitHub.</p>
         <div class="github-buttons">
-          <a href="https://canva.link/tvuo4dqoxi5nbgr" target="_blank" rel="noopener noreferrer" class="button">
-            Buka di Canva
+          <a href="https://archiveofjahra.github.io/Pengolahan-Citra-Digital-Semester-3/UAS-PemulihanCitra.html" target="_blank" rel="noopener noreferrer" class="button">
+            Buka Web UAS
+          </a>
+          <a href="https://github.com/archiveofjahra/Pengolahan-Citra-Digital-Semester-3" target="_blank" rel="noopener noreferrer" class="button button-outline">
+            Lihat Kode di GitHub
           </a>
         </div>
-      </div>
+      </section>
 
-      <p class="section-note">
-        Kumpulan karya desain dan dokumentasi visual selama menjabat sebagai PJ PDD di Bidang Eksternal Himakom.
-      </p>
-    </section>
-
-    <section class="certificate-section">
-      <div class="section-head-row">
-        <div>
-          <span class="badge-tag">Seminar, Webinar &amp; Kegiatan Lainnya</span>
-          <h2>Arsip Sertifikat-Sertifikat</h2>
+      <section class="figma-section">
+        <div class="section-head-row">
+          <div>
+            <span class="badge-tag">UI/UX Prototype • Figma</span>
+            <h2>Project UAP HCI</h2>
+          </div>
+          <div class="github-buttons">
+            <button type="button" class="button button-outline toggle-embed-btn" data-target="figma-embed-wrap">
+              Sembunyikan / Tampil Embed
+            </button>
+            <a href="https://www.figma.com/design/Gl4AQLGx9dLLDMryipntzz/project-UAP-HCI?node-id=143-315&t=tojNY4VT4nztVij8-1" target="_blank" rel="noopener noreferrer" class="button">
+              Buka di Figma
+            </a>
+          </div>
         </div>
-        <div class="github-buttons">
-          <a href="https://drive.google.com/drive/folders/10aPmGSnbxEvSUaThTIuUDPNy_8f84f6w?usp=drive_link" target="_blank" rel="noopener noreferrer" class="button">
-            Buka Folder Sertifikat
-          </a>
-        </div>
-      </div>
 
-      <p class="section-note">
-        Rekap sertifikat keikutsertaan kegiatan Himakom, seminar, webinar, serta pelatihan pendukung kompetensi.
-      </p>
-    </section>
+        <p class="section-note">
+          Pratinjau desain &amp; alur antarmuka langsung di halaman portofolio.
+        </p>
 
-    <section class="himakom-section">
-      <div class="section-head-row">
-        <div>
-          <span class="badge-tag badge-org">Himakom Periode 2026 • Bidang Eksternal</span>
-          <h2>Aktif Mengikuti Kegiatan yang Diselenggarakan Himakom</h2>
-        </div>
-        <div class="github-buttons">
-          <a href="https://docs.google.com/document/d/1tMvpf0fUvUP8PJ3S19ZCKww4qVM5eFs6/edit?usp=sharing&ouid=105995485423981964468&rtpof=true&sd=true" target="_blank" class="button">
-            Buka Kartu Kendali (Drive)
-          </a>
-          <a href="assets/Vidia%20Zahra%20A_Karken_Himakom_2026.docx" download class="button button-outline">
-            Unduh .docx
-          </a>
-        </div>
-      </div>
-
-      <p class="section-note">
-        Rekap keikutsertaan pengurus Himakom (Vidia Zahra Atikah, NPM 2517053019, Ilmu Komputer PSDKU).
-      </p>
-
-      <div class="karken-table-wrap">
-        <table class="karken-table">
-          <thead>
-            <tr>
-              <th>No</th>
-              <th>Nama Kegiatan</th>
-              <th>Tanggal</th>
-              <th>Penyelenggara</th>
-              <th>Status</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>1</td><td>PL</td><td>11-04-26</td><td>Presidum</td><td>Peserta</td></tr>
-            <tr><td>2</td><td>LKMM-TD</td><td>10-05-26</td><td>Kaderisasi</td><td>Peserta</td></tr>
-            <tr><td>3</td><td>Upgrading</td><td>23-05-26</td><td>Presidium</td><td>Peserta</td></tr>
-            <tr><td>4</td><td>PMK</td><td>06-06-26</td><td>Medinfo</td><td>Peserta</td></tr>
-            <tr><td>5</td><td>SPIA-SPIK</td><td>16-05-26</td><td>Kesekretariatan</td><td>Peserta</td></tr>
-            <tr><td>6</td><td>SR</td><td>13-06-26</td><td>Eksternal</td><td>Panitia</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="archive-section">
-      <h2 class="archive-heading">ARSIP TUGAS, KUIS, DAN DOKUMENTASI</h2>
-
-      <div class="archive-stack">
-        <div class="doc-box doc-box--wide">
-          <h4>Video Penjelasan UAS PCD</h4>
+        <div id="figma-embed-wrap" class="doc-box figma-box">
+          <h4>Prototype UAP HCI</h4>
           <iframe
-            src="https://drive.google.com/file/d/1xuBnhcq0QhJizcWr6F38NLz1Xf5YbW84/preview"
-            class="drive-video-frame"
-            allow="autoplay"
+            src="https://embed.figma.com/design/Gl4AQLGx9dLLDMryipntzz/project-UAP-HCI?node-id=143-315&embed-host=share"
+            class="figma-frame"
+            loading="lazy"
             allowfullscreen>
           </iframe>
         </div>
+      </section>
+    </div>
 
-        <div class="archive-pair">
-          <div class="doc-box">
-            <h4>Kuis PCD</h4>
-            <iframe
-              src="https://drive.google.com/file/d/1e1drbFRQaVp-lQmiLJmIZ651URL9psK3/preview"
-              class="doc-frame-sheet"
-              allowfullscreen>
-            </iframe>
+    <!-- PANEL 02: GRID CANVA & SERTIFIKAT + HIMAKOM -->
+    <div class="binder-sheet" data-panel="himakom" hidden>
+      <div class="link-grid-pair">
+        <section class="canva-section link-card">
+          <span class="badge-tag badge-org">Desain &amp; Dokumentasi • Canva</span>
+          <h2>Arsip Design Selama Menjadi PDD di Eksternal Himakom</h2>
+          <p class="section-note">
+            Kumpulan karya desain dan dokumentasi visual selama menjabat sebagai PJ PDD di Bidang Eksternal Himakom.
+          </p>
+          <div class="github-buttons link-card-footer">
+            <a href="https://canva.link/tvuo4dqoxi5nbgr" target="_blank" rel="noopener noreferrer" class="button">
+              Buka di Canva
+            </a>
           </div>
+        </section>
 
-          <div class="doc-box">
-            <h4>Video Penjelasan KUIS PCD</h4>
-            <iframe
-              src="https://drive.google.com/file/d/172dpy6avVfdlHxTkcgzPVBHlH0oJth5N/preview"
-              class="drive-video-frame"
-              allow="autoplay"
-              allowfullscreen>
-            </iframe>
+        <section class="certificate-section link-card">
+          <span class="badge-tag">Seminar, Webinar &amp; Kegiatan Lainnya</span>
+          <h2>Arsip Sertifikat-Sertifikat</h2>
+          <p class="section-note">
+            Rekap sertifikat keikutsertaan kegiatan Himakom, seminar, webinar, serta pelatihan pendukung kompetensi.
+          </p>
+          <div class="github-buttons link-card-footer">
+            <a href="https://drive.google.com/drive/folders/10aPmGSnbxEvSUaThTIuUDPNy_8f84f6w?usp=drive_link" target="_blank" rel="noopener noreferrer" class="button">
+              Buka Folder Sertifikat
+            </a>
           </div>
-        </div>
-
-        <div class="archive-pair">
-          <div class="doc-box">
-            <h4>Tugas 1 Format Citra</h4>
-            <iframe
-              src="https://docs.google.com/spreadsheets/d/1zuv3YExC87fg7hRUhHAXoT2xNH0JdOmX/preview"
-              class="doc-frame-sheet"
-              allowfullscreen>
-            </iframe>
-          </div>
-
-          <div class="doc-box">
-            <h4>Video Penjelasan Tugas 1</h4>
-            <iframe
-              src="https://drive.google.com/file/d/1bA5qJkpnggF_IHpVkyGKNuV_0Qcal6TC/preview"
-              class="drive-video-frame"
-              allow="autoplay"
-              allowfullscreen>
-            </iframe>
-          </div>
-        </div>
-
-        <div class="archive-pair">
-          <div class="doc-box">
-            <h4>Tugas 2 Operasi Citra</h4>
-            <iframe
-              src="https://docs.google.com/spreadsheets/d/12r0NTUyi23IIAvZmw4xK1qLwE9Tzpf9b/preview"
-              class="doc-frame-sheet"
-              allowfullscreen>
-            </iframe>
-          </div>
-
-          <div class="doc-box">
-            <h4>Tugas 3 Histogram Konvolusi Penapisan Citra</h4>
-            <iframe
-              src="https://docs.google.com/spreadsheets/d/1eFUxrAgsvxx3jNsEJp5cw9C-C-hvPRQWOEmTyYSWTT8/preview"
-              class="doc-frame-sheet"
-              allowfullscreen>
-            </iframe>
-          </div>
-        </div>
+        </section>
       </div>
-    </section>
+
+      <section class="himakom-section">
+        <div class="section-head-row">
+          <div>
+            <span class="badge-tag badge-org">Himakom Periode 2026 • Bidang Eksternal</span>
+            <h2>Aktif Mengikuti Kegiatan yang Diselenggarakan Himakom</h2>
+          </div>
+          <div class="github-buttons">
+            <a href="https://docs.google.com/document/d/1tMvpf0fUvUP8PJ3S19ZCKww4qVM5eFs6/edit?usp=sharing&ouid=105995485423981964468&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="button">
+              Buka Kartu Kendali (Drive)
+            </a>
+            <a href="assets/Vidia%20Zahra%20A_Karken_Himakom_2026.docx" download class="button button-outline">
+              Unduh .docx
+            </a>
+          </div>
+        </div>
+
+        <p class="section-note">
+          Rekap keikutsertaan pengurus Himakom (Vidia Zahra Atikah, NPM 2517053019, Ilmu Komputer PSDKU).
+        </p>
+
+        <div class="karken-table-wrap">
+          <table class="karken-table">
+            <thead>
+              <tr>
+                <th>No</th>
+                <th>Nama Kegiatan</th>
+                <th>Tanggal</th>
+                <th>Penyelenggara</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>PL</td><td>11-04-26</td><td>Presidum</td><td>Peserta</td></tr>
+              <tr><td>2</td><td>LKMM-TD</td><td>10-05-26</td><td>Kaderisasi</td><td>Peserta</td></tr>
+              <tr><td>3</td><td>Upgrading</td><td>23-05-26</td><td>Presidium</td><td>Peserta</td></tr>
+              <tr><td>4</td><td>PMK</td><td>06-06-26</td><td>Medinfo</td><td>Peserta</td></tr>
+              <tr><td>5</td><td>SPIA-SPIK</td><td>16-05-26</td><td>Kesekretariatan</td><td>Peserta</td></tr>
+              <tr><td>6</td><td>SR</td><td>13-06-26</td><td>Eksternal</td><td>Panitia</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <!-- PANEL 03: ARSIP KARYA, KUIS & DOKUMENTASI -->
+    <div class="binder-sheet" data-panel="arsip" hidden>
+      <section class="archive-section">
+        <div class="archive-toolbar">
+          <h2 class="archive-heading">ARSIP KARYA, KUIS, DAN DOKUMENTASI</h2>
+          <div class="filter-pills" role="group" aria-label="Filter Arsip">
+            <button type="button" class="filter-pill is-active" data-filter="all">Semua</button>
+            <button type="button" class="filter-pill" data-filter="video">Video</button>
+            <button type="button" class="filter-pill" data-filter="dokumen">Kuis &amp; Tugas</button>
+          </div>
+        </div>
+
+        <div class="archive-stack">
+          <div class="doc-box doc-box--wide" data-kind="video">
+            <h4>Video Penjelasan UAS PCD</h4>
+            <iframe
+              src="https://drive.google.com/file/d/1xuBnhcq0QhJizcWr6F38NLz1Xf5YbW84/preview"
+              class="drive-video-frame"
+              loading="lazy"
+              allow="autoplay"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <div class="archive-pair">
+            <div class="doc-box" data-kind="dokumen">
+              <h4>Kuis PCD</h4>
+              <iframe
+                src="https://drive.google.com/file/d/1e1drbFRQaVp-lQmiLJmIZ651URL9psK3/preview"
+                class="doc-frame-sheet"
+                loading="lazy"
+                allowfullscreen>
+              </iframe>
+            </div>
+
+            <div class="doc-box" data-kind="video">
+              <h4>Video Penjelasan KUIS PCD</h4>
+              <iframe
+                src="https://drive.google.com/file/d/172dpy6avVfdlHxTkcgzPVBHlH0oJth5N/preview"
+                class="drive-video-frame"
+                loading="lazy"
+                allow="autoplay"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+
+          <div class="archive-pair">
+            <div class="doc-box" data-kind="dokumen">
+              <h4>Tugas 1 Format Citra</h4>
+              <iframe
+                src="https://docs.google.com/spreadsheets/d/1zuv3YExC87fg7hRUhHAXoT2xNH0JdOmX/preview"
+                class="doc-frame-sheet"
+                loading="lazy"
+                allowfullscreen>
+              </iframe>
+            </div>
+
+            <div class="doc-box" data-kind="video">
+              <h4>Video Penjelasan Tugas 1</h4>
+              <iframe
+                src="https://drive.google.com/file/d/1bA5qJkpnggF_IHpVkyGKNuV_0Qcal6TC/preview"
+                class="drive-video-frame"
+                loading="lazy"
+                allow="autoplay"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+
+          <div class="archive-pair">
+            <div class="doc-box" data-kind="dokumen">
+              <h4>Tugas 2 Operasi Citra</h4>
+              <iframe
+                src="https://docs.google.com/spreadsheets/d/12r0NTUyi23IIAvZmw4xK1qLwE9Tzpf9b/preview"
+                class="doc-frame-sheet"
+                loading="lazy"
+                allowfullscreen>
+              </iframe>
+            </div>
+
+            <div class="doc-box" data-kind="dokumen">
+              <h4>Tugas 3 Histogram Konvolusi Penapisan Citra</h4>
+              <iframe
+                src="https://docs.google.com/spreadsheets/d/1eFUxrAgsvxx3jNsEJp5cw9C-C-hvPRQWOEmTyYSWTT8/preview"
+                class="doc-frame-sheet"
+                loading="lazy"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
   </main>
 
   <footer>
     <p>&copy; 2026 Vidia Zahra Atikah. Computer Science, PSDKU Way Kanan. University Of Lampung.</p>
   </footer>
+
+  <script>
+    const tabs = document.querySelectorAll('.folder-tab');
+    const panels = document.querySelectorAll('.binder-sheet');
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const target = tab.dataset.tab;
+        tabs.forEach((t) => {
+          const active = t === tab;
+          t.classList.toggle('is-active', active);
+          t.setAttribute('aria-selected', String(active));
+        });
+        panels.forEach((panel) => {
+          panel.hidden = panel.dataset.panel !== target;
+        });
+      });
+    });
+
+    const toggleEmbedBtn = document.querySelector('.toggle-embed-btn');
+    if (toggleEmbedBtn) {
+      toggleEmbedBtn.addEventListener('click', () => {
+        const box = document.getElementById(toggleEmbedBtn.dataset.target);
+        if (box) box.hidden = !box.hidden;
+      });
+    }
+
+    const filterPills = document.querySelectorAll('.filter-pill');
+    const docBoxes = document.querySelectorAll('.archive-stack .doc-box');
+
+    filterPills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        const kind = pill.dataset.filter;
+        filterPills.forEach((p) => p.classList.toggle('is-active', p === pill));
+
+        docBoxes.forEach((box) => {
+          const match = kind === 'all' || box.dataset.kind === kind;
+          box.classList.toggle('is-hidden', !match);
+        });
+
+        document.querySelectorAll('.archive-pair').forEach((pair) => {
+          const visibleCards = pair.querySelectorAll('.doc-box:not(.is-hidden)').length;
+          pair.style.display = visibleCards === 0 ? 'none' : '';
+        });
+      });
+    });
+  </script>
 </body>
 </html>
